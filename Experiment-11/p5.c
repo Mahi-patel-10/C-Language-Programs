@@ -8,11 +8,10 @@
 int main() 
 {
     int n, isSymmetric = 1;
-
+    int mat[10][10];
+   
     printf("Enter the size of the square matrix (n): ");
     scanf("%d", &n);
-
-    int mat[n][n];
 
     // Read matrix elements //
     printf("Enter elements of %dx%d matrix:\n", n, n);
