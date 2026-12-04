@@ -15,7 +15,7 @@ struct student
 int main() 
 {
     int i, n;
-    struct student s[n];
+    struct student s[10];
     struct student *p = s;     // Pointer for student array //
     struct student *top = s;   // Pointer for highest percentage student //
 
