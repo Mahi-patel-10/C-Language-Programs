@@ -7,7 +7,7 @@
 
 int main() 
 {
-    int n, isSymmetric = 1;
+    int n,i,j, isSymmetric = 1;
     int mat[10][10];
    
     printf("Enter the size of the square matrix (n): ");
@@ -15,18 +15,18 @@ int main()
 
     // Read matrix elements //
     printf("Enter elements of %dx%d matrix:\n", n, n);
-    for (int i = 0; i < n; i++) 
+    for (i = 0; i < n; i++) 
     {
-        for (int j = 0; j < n; j++) 
+        for (j = 0; j < n; j++) 
         {
             scanf("%d", (*(mat + i) + j));
         }
     }
 
     // Check symmetry //
-    for (int i = 0; i < n; i++) 
+    for (i = 0; i < n; i++) 
     {
-        for (int j = 0; j < n; j++) 
+        for (j = 0; j < n; j++) 
         {
             if (*(*(mat + i) + j) != *(*(mat + j) + i)) 
             {
