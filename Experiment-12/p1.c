@@ -11,7 +11,7 @@ int main()
 
     // Write characters to file //
     fp = fopen("data.txt", "w");
-    printf("Enter text let:\n");
+    printf("Enter text:\n");
     while ((ch = getchar()) != '\n') 
     {
         fputc(ch, fp);
