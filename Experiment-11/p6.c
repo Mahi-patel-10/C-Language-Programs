@@ -15,13 +15,12 @@ struct student
 int main() 
 {
     int i, n;
-
-    printf("Enter number of students: ");
-    scanf("%d", &n);
-
     struct student s[n];
     struct student *p = s;     // Pointer for student array //
     struct student *top = s;   // Pointer for highest percentage student //
+
+    printf("Enter number of students: ");
+    scanf("%d", &n);
 
     // Input student details //
     for (i = 0; i < n; i++) 
