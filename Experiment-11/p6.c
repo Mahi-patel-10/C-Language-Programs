@@ -14,7 +14,7 @@ struct student
 
 int main() 
 {
-    int n;
+    int i, n;
 
     printf("Enter number of students: ");
     scanf("%d", &n);
@@ -24,7 +24,7 @@ int main()
     struct student *top = s;   // Pointer for highest percentage student //
 
     // Input student details //
-    for (int i = 0; i < n; i++) 
+    for (i = 0; i < n; i++) 
     {
         printf("\nStudent %d \nName: ", i + 1);
         scanf(" %[^\n]", (p + i)->name);
@@ -37,7 +37,7 @@ int main()
     }
 
     // Find highest percentage //
-    for (int i = 1; i < n; i++) 
+    for (i = 1; i < n; i++) 
     {
         if ((p + i)->per > top->per) 
         {
