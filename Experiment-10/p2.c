@@ -24,10 +24,10 @@ struct person
 int main() 
 {
     struct person p[10];
-    int current_year = 2026;
+    int i,current_year = 2026;
 
     // Input details //
-    for (int i = 0; i < 3; i++) 
+    for (i = 0; i < 10; i++) 
     {
         printf("\nEnter details for Person-%d \n", i+1);
         printf("Name: ");
@@ -40,10 +40,10 @@ int main()
 
     // Sort the detail as per age //
     printf("\n--- Person Details ---\n");
-    for (int i = 0; i < 3; i++) 
+    for (i = 0; i < 10; i++) 
     {
         printf("\nName: %s\n", p[i].name);
-        if (p[i].calc_age < 18) 
+        if (p[i].calc_age <= 18) 
         {
             p[i].info.dob[0] = p[i].d;
             p[i].info.dob[1] = p[i].m;
